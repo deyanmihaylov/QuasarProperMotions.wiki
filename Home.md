@@ -12,7 +12,12 @@ This run is intended to study the dipole structure in the Gaia DR2 quasar proper
 
 I would next like to run two quadrupole (Lmax=2) analyses (one with and one without --mod_basis) on the same dataset. These will be used to show the benefit of the change of basis.
 
+* python3 main.py --Lmax 2 --dataset 4 
+* python3 main.py --Lmax 2 --dataset 4 --mod_basis
+
 ## Full analysis
 
 For the final "production runs" we will only use mod_basis. I would like to try a run with Lmax=3 and a run with Lmax=4 on the same dataset. These are the runs we will actually use to place limits.
 
+* python3 main.py --Lmax 3 --dataset 4 --mod_basis
+* python3 main.py --Lmax 4 --dataset 4 --mod_basis
