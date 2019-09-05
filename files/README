@@ -1,0 +1,29 @@
+This run is intended to study the dipole structure in the Gaia DR2 quasar proper motions.
+It uses Lmax=1 (i.e. dipole only) and runs on the full Gaia data (type 2 and 3) with the following command line.
+
+python3 main.py --Lmax 1 --nthreads 90 --dataset 4 --injection 0 --nlive 1024 --maxmcmc 64 --llmethod permissive --prior_bounds 0.3 --plotting
+
+
+
+
+
+Job Details
+--------------------------
+
+Ran on BlueBEAR, starting at Wed Sep  4 12:57:31 2019, finishing ???.
+The sbatch file was the following.
+
+#!/bin/bash
+#SBATCH --account=sesanaa-grav-waves
+#SBATCH --qos bbdefault
+#SBATCH --time 3-0
+#SBATCH --chdir=/rds/homes/m/moorecj/pmQSOs/QuasarProperMotions
+#SBATCH --nodes 1-1
+#SBATCH --ntasks 30
+#SBATCH --job-name=VSHfit
+#SBATCH --mail-type NONE
+set -e
+module purge; module load bluebear; module load Python/3.6.3-iomkl-2018a
+python3 main.py --Lmax 1 --nthreads 90 --dataset 4 --injection 0 --nlive 1024 --maxmcmc 64 --llmethod permissive --prior_bounds 0.3 --plotting
+
+
