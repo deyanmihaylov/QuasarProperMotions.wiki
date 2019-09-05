@@ -1,5 +1,3 @@
-# Plots
-
 ![QSO Positions](files/qso_positions.png)
 
 ![Proper motion error size histogram](files/qso_pm_hist.png)
