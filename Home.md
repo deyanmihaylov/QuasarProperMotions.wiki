@@ -6,7 +6,7 @@ Welcome to the QuasarProperMotions wiki!
 
 This is intended to study the dipole structure in the Gaia DR2 quasar proper motions (uses Lmax=1 and type 2 and 3 data):
 
-* Dipole run: [README](files/README "readme file"),
+* Dipole run: [README](files/dipole/README "readme file"),
 [POSTERIOR](files/dipole/README "posterior file"), and [PLOTS](DIPOLE_ANALYSIS_PLOTS).
 
 ## Quadrupole analysis
