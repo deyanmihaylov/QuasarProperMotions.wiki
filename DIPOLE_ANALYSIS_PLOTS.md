@@ -1,4 +1,4 @@
-![QSO Positions](files/qso_positions_dipolerun1.png)
+![QSO Positions](files/dipole/qso_positions_dipolerun1.png)
 
 ![Proper motion error size histogram](files/dipole/qso_pm_hist_dipolerun1.png)
 
