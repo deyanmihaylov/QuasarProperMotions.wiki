@@ -7,3 +7,5 @@
 ![K-matrix](files/dipole/qso_vsh_overlaps_dipolerun1.png)
 
 ![Corner Plot](files/dipole/corner_dipolerun1.png)
+
+![Sky Map Plot](files/dipole/dipole.pdf)
