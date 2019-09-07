@@ -10,7 +10,7 @@ python3 main.py --Lmax 1 --nthreads 90 --dataset 4 --injection 0 --nlive 1024 --
 Job Details
 --------------------------
 
-Ran on BlueBEAR, starting at Wed Sep  4 12:57:31 2019, finishing ???.
+Ran on BlueBEAR, starting at Wed Sep 4 12:57:31 2019, finishing at Sat Sep 07:07:54 2019.
 The sbatch file was the following.
 
 #!/bin/bash

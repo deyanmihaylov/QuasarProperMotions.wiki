@@ -4,14 +4,15 @@ Welcome to the QuasarProperMotions wiki!
 
 ## Dipole analysis (COMPLETE)
 
-This is intended to study the dipole structure in the Gaia DR2 quasar proper motions (uses Lmax=1 and type 2 and 3 data):
+This is to study the dipole structure in the Gaia DR2 quasar proper motions (uses Lmax=1 and type 2 and 3 data):
 
 * Dipole run: [README](files/dipole/README "readme file"),
-[POSTERIOR](files/dipole/README "posterior file"), and [PLOTS](DIPOLE_ANALYSIS_PLOTS).
+[POSTERIOR](files/dipole/posterior_dipolerun1.dat "posterior file"), and [PLOTS](DIPOLE_ANALYSIS_PLOTS).
 
 ## Quadrupole analysis (NOT STARTED)
 
-I would next like to run two quadrupole (Lmax=2) analyses (one with and one without --mod_basis) on the same dataset. These will be used to show the benefit of the change of basis.
+I would next like to run two quadrupole (Lmax=2) analyses (one with and one without --mod_basis) on the same dataset. 
+These will be used to show the benefit of the change of basis.
 
 * VSH_basis run: (i.e. python3 main.py --Lmax 2 --dataset 4)
 * Mod_basis run: (i.e. python3 main.py --Lmax 2 --dataset 4 --mod_basis)

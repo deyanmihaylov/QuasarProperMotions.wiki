@@ -5,3 +5,5 @@
 ![Error eccentricities](files/dipole/qso_err_ecc_hist_dipolerun1.png)
 
 ![K-matrix](files/dipole/qso_vsh_overlaps_dipolerun1.png)
+
+![Corner Plot](files/dipole/corner_dipolerun1.png)
