@@ -2,7 +2,7 @@ Welcome to the QuasarProperMotions wiki!
 
 # Mock 1D sky
 
-* Jupyter notebook 
+* Jupyter notebook [Notebook](files/1D_sky.ipynb "Jupiter notebook")
 
 # Results For Paper
 
