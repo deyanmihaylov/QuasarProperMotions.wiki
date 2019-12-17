@@ -1,5 +1,9 @@
 Welcome to the QuasarProperMotions wiki!
 
+# Mock 1D sky
+
+* Jupyter notebook 
+
 # Results For Paper
 
 ## Dipole analysis (COMPLETE)
