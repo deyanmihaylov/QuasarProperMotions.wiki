@@ -1,0 +1,39 @@
+[General]
+output_dir = ./Lmax2_type2and3
+verbose = 3
+plotting = 0
+
+[Data]
+Lmax = 2
+N_obj = 10000
+positions = 4
+positions_seed = 2
+positions_method = bunched
+bunch_size_polar = 0.0
+bunch_size_azimuthal = 0.0
+proper_motions = 4
+proper_motions_seed = 2
+proper_motions_method = dipole
+dipole = 0.2
+multipole = [0.2]
+proper_motion_errors = 4
+proper_motion_errors_method = flat
+proper_motion_errors_std = 0.1
+proper_motion_errors_corr = 0.0
+proper_motion_noise = 0.0
+proper_motion_noise_seed = 3
+basis = orthogonal
+
+[MCMC]
+logL_method = quadratic
+nthreads = 8
+nlive = 1024
+maxmcmc = 512
+prior_bounds = 0.5
+beta = 0.03
+gamma = 1.65
+
+[Post_processing]
+pol = GR
+limit = 90
+
