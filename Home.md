@@ -5,8 +5,8 @@ Welcome to the QuasarProperMotions wiki!
 * Jupyter notebook [Notebook](files/1D_sky.ipynb "Jupiter notebook")
 
 # Results (BlueBEAR 27/11/2020)
-* posterior samples file: 
-* config file
+* posterior samples file: [POSTERIOR](files/BlueBEAR_results/posterior.dat)
+* config file [CONFIG](files/BlueBEAR_results/config.par)
 
 
 
