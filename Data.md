@@ -69,7 +69,7 @@ In Gaia EDR3 there is a table `gaiaedr3.agn_cross_id` which contains 1614173 obj
 
 ### QSOs from Gaia DR1 in EDR3
 
-As discussed [above](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/Data/_edit#gaia-dr1), there are 2191 QSOs in Gaia DR1. Out of them, 2080 can be found in the table `gaiadr1.gaia_source` and 2079 can be matched to objects in Gaia DR2. Because of possible duplicate sources when matching between data releases, 2096 of these objects can be found in Gaia EDR3. The data can be obtained using the query
+As discussed [above](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/Data/_edit#gaia-dr1), there are 2191 QSOs in Gaia DR1. Out of them, 2080 can be found in the table `gaiadr1.gaia_source` and 2079 can be matched to objects in Gaia DR2. Because of possible duplicate sources when matching between data releases, 2096 matches for these objects can be found in Gaia EDR3. The data can be obtained using the query
 
     SELECT * FROM gaiaedr3.gaia_source AS edr3
     WHERE edr3.source_id IN
