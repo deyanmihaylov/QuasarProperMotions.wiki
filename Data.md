@@ -38,7 +38,9 @@ The table gaiadr2.aux_iers_gdr2_cross_id contains 2820 Gaia DR2 objects which ar
 
 The Gaia CRF2 dataset (CRF stands for Celestial Reference Frame) is the union of the preceding 2 datasets and contains 556869 objects. The data can be obtained using the query
 
-
+    SELECT * FROM gaiadr2.gaia_source AS dr2
+    WHERE dr2.source_id IN (SELECT source_id FROM gaiadr2.aux_allwise_agn_gdr2_cross_id)
+    OR dr2.source_id IN (SELECT source_id FROM gaiadr2.aux_iers_gdr2_cross_id)
 
 ### FROT23 dataset
 
