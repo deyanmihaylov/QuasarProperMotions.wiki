@@ -30,7 +30,9 @@ The table `gaiadr2.aux_allwise_agn_gdr2_cross_id` contains 555934 Gaia DR2 objec
 ### Matches from ICRF3 dataset
 The table gaiadr2.aux_iers_gdr2_cross_id contains 2820 Gaia DR2 objects which are part of the ICRF3 database. All of these have `frame_rotator_object_type = 2` (but are not all objects with this property in DR2). The data for these objects can be extracted using the query
 
-    SELECT * FROM gaiadr2.gaia_source AS dr2 WHERE dr2.source_id IN (SELECT source_id FROM gaiadr2.aux_iers_gdr2_cross_id)
+    SELECT * FROM gaiadr2.gaia_source AS dr2
+    WHERE dr2.source_id IN
+    (SELECT source_id FROM gaiadr2.aux_iers_gdr2_cross_id)
 
 ### Gaia CRF2
 
