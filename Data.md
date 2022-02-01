@@ -51,8 +51,8 @@ As discussed [above](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/D
     SELECT * FROM gaiadr2.gaia_source AS dr2
     WHERE dr2.source_id IN
     (
-	SELECT dr2_source_id FROM gaiadr2.dr1_neighbourhood dr1_nbhd
-	WHERE dr1_nbhd.dr1_source_id IN (SELECT source_id FROM gaiadr1.aux_qso_icrf2_match)
+        SELECT dr2_source_id FROM gaiadr2.dr1_neighbourhood dr1_nbhd
+        WHERE dr1_nbhd.dr1_source_id IN (SELECT source_id FROM gaiadr1.aux_qso_icrf2_match)
     )
 
 ## Gaia EDR3
