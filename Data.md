@@ -32,6 +32,12 @@ The table gaiadr2.aux_iers_gdr2_cross_id contains 2820 Gaia DR2 objects which ar
 
     SELECT * FROM gaiadr2.gaia_source AS dr2 WHERE dr2.source_id IN (SELECT source_id FROM gaiadr2.aux_iers_gdr2_cross_id)
 
+### Gaia CRF2
+
+The Gaia CRF2 dataset (CRF stands for Celestial Reference Frame) is the union of the preceding 2 datasets and contains 556869 objects. The data can be obtained using the query
+
+
+
 ### FROT23 dataset
 
 FROT23 is shorthand for "Frame Rotation Object Type 2 or 3". In general, these are objects which were used in some way to fix the Gaia reference frame. The dataset is comprised of the objects for which the column `frame_rotator_object_type` has value 2 or 3. In principle this dataset can be split into 2, however in practice the objects with `frame_rotator_object_type = 2` are 2 orders of magnitude fewer than those with `frame_rotator_object_type = 3` and therefore we consider only the full dataset.
@@ -49,7 +55,9 @@ As discussed [above](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/D
 
 In Gaia EDR3 there is a table `gaiaedr3.agn_cross_id` which contains 1614173 objects from the AllWISE AGN catalogue. This data can be obtained using the query
 
-
+    SELECT * FROM gaiaedr3.gaia_source AS edr3
+    WHERE edr3.source_id IN
+    (SELECT source_id FROM gaiaedr3.agn_cross_id)
 
 ## Additional data
 
