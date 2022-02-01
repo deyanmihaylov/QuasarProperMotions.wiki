@@ -25,7 +25,9 @@ The situation becomes more involved in Data Release 2, because there are more ob
 ### Matches from AllWISE AGN dataset
 The table `gaiadr2.aux_allwise_agn_gdr2_cross_id` contains 555934 Gaia DR2 objects which are part of the AllWISE AGN catalogue (see [arXiv:1804.09377](https://arxiv.org/abs/1804.09377)). The data can be extracted using the query
 
-    SELECT * FROM gaiadr2.gaia_source AS dr2 WHERE dr2.source_id IN (SELECT source_id FROM gaiadr2.aux_allwise_agn_gdr2_cross_id)
+    SELECT * FROM gaiadr2.gaia_source AS dr2
+    WHERE dr2.source_id IN
+    (SELECT source_id FROM gaiadr2.aux_allwise_agn_gdr2_cross_id)
 
 ### Matches from ICRF3 dataset
 The table gaiadr2.aux_iers_gdr2_cross_id contains 2820 Gaia DR2 objects which are part of the ICRF3 database. All of these have `frame_rotator_object_type = 2` (but are not all objects with this property in DR2). The data for these objects can be extracted using the query
@@ -77,7 +79,7 @@ In Gaia EDR3 there is a table `gaiaedr3.agn_cross_id` which contains 1614173 obj
 
 ### Gaia EDR3 Frame Rotator Sources
 
-429249 sources used to compute the Gaia reference frame. 429203 of these sources are also contained in the Gaia EDR3 AGN table (see [here](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/Data/_edit#gaia-edr3-agn)).
+429249 sources used to compute the Gaia reference frame. 429203 of these sources are also contained in the Gaia EDR3 AGN table (see [here](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/Data/_edit#gaia-edr3-agn) for details).
 
 The AGIS frame rotator algorithm has two different parts:
 
