@@ -54,10 +54,6 @@ This dataset has `frame_rotator_object_type = 3` and the data can be extracted u
 
     SELECT * FROM gaiadr2.gaia_source AS dr2 WHERE dr2.frame_rotator_object_type = 3
 
-### FROT23 dataset
-
-FROT23 is shorthand for "Frame Rotation Object Type 2 or 3". In general, these are objects which were used in some way to fix the Gaia reference frame. The dataset is comprised of the objects for which the column `frame_rotator_object_type` has value 2 or 3. In principle this dataset can be split into 2, however in practice the objects with `frame_rotator_object_type = 2` are 2 orders of magnitude fewer than those with `frame_rotator_object_type = 3` and therefore we consider only the full dataset.
-
 ### QSOs from Gaia DR1 in DR2
 
 As discussed [above](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/Data/_edit#gaia-dr1), there are 2191 QSOs in Gaia DR1. Out of them, 2080 can be found in the table `gaiadr1.gaia_source`. Furthermore, 2079 of these 2080 can be found in Gaia DR2. The data can be obtained using the query
