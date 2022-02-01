@@ -8,7 +8,9 @@ There are only a handful of quasars in Gaia DR1. A table was prepared as a resul
 
 There is a discrepancy between the entries in this table and the data available in the official Gaia DR1 (table `gaiadr1.gaia_source`). If we try to find the quasars from `gaiadr1.aux_qso_icrf2_match` in `gaiadr1.gaia_source` using
 
-    SELECT * FROM gaiadr1.gaia_source dr1 INNER JOIN (SELECT * FROM gaiadr1.aux_qso_icrf2_match) dr1qso ON dr1.source_id = dr1qso.source_id
+    SELECT * FROM gaiadr1.gaia_source AS dr1 
+    WHERE dr1.source_id IN
+    (SELECT source_id FROM gaiadr1.aux_qso_icrf2_match)
 
 we only find 2080 quasars, i.e., there are 111 entries which are not found in the official data release. According to private communication with François Mignard, this is because the CRF sample is prepared ahead of the official release, and some of the entires that were used for the CRF were removed from the release.
 
