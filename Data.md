@@ -160,6 +160,10 @@ As discussed [above](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/D
 
 ## Additional data
 
+### Simulated data - QSOs in GUMS
+
+The table `gum_qso` contains simulated data for 979315 QSOs. It can be downloaded from [here](https://cdsarc.cds.unistra.fr/ftp/VI/137/). Unfortunately, it only contains the (simulated) proper motions without the associated uncertainties.
+
 ## Production datasets
 
 ### Gaia CRF2
