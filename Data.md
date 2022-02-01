@@ -91,6 +91,30 @@ The data can be obtained using the following query
     WHERE edr3.source_id IN
     (SELECT source_id FROM gaiaedr3.frame_rotator_source)
 
+### Frame rotator type 2 sources from Gaia DR2 in EDR3
+
+The dataset of 2843 `frame_rotator_object_type = 2` objects in Gaia DR2 is matched to 2895 objects in Gaia EDR3. They data can be extracted using the query
+
+    SELECT * FROM gaiaedr3.gaia_source AS edr3
+    WHERE edr3.source_id IN
+    (
+        SELECT dr3_source_id FROM gaiaedr3.dr2_neighbourhood AS dr2_nbhd
+        WHERE dr2_nbhd.dr2_source_id IN
+        (SELECT source_id FROM gaiadr2.gaia_source AS dr2 WHERE dr2.frame_rotator_object_type = 2)
+    )
+
+### Frame rotator type 3 sources from Gaia DR2 in EDR3
+
+The dataset of 489163 `frame_rotator_object_type = 3` objects in Gaia DR2 is matched to 493446 objects in Gaia EDR3. They data can be extracted using the query
+
+    SELECT * FROM gaiaedr3.gaia_source AS edr3
+    WHERE edr3.source_id IN
+    (
+        SELECT dr3_source_id FROM gaiaedr3.dr2_neighbourhood AS dr2_nbhd
+        WHERE dr2_nbhd.dr2_source_id IN
+        (SELECT source_id FROM gaiadr2.gaia_source AS dr2 WHERE dr2.frame_rotator_object_type = 3)
+    )
+
 ### QSOs from Gaia DR1 in EDR3
 
 As discussed [above](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/Data/_edit#gaia-dr1), there are 2191 QSOs in Gaia DR1. Out of them, 2080 can be found in the table `gaiadr1.gaia_source` and 2079 can be matched to objects in Gaia DR2. Because of possible duplicate sources when matching between data releases, 2096 matches for these objects can be found in Gaia EDR3. The data can be obtained using the query
