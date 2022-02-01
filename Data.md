@@ -20,13 +20,13 @@ These discrepancies are not too disconcerting, since there is only 1 quasar (out
 
 The situation becomes more involved in Data Release 2, because there are more objects which were observed and therefore more data to deal with. All in all, there are around half a million QSOs in Gaia DR2 for which astrometric measurements are available.
 
-### AllWISE dataset
-The table `gaiadr2.aux_allwise_agn_gdr2_cross_id` contains 555934 rows. These are AGN which were matched against objects in the AllWISE survey. The data can be extracted using the query
+### Matches from AllWISE AGN dataset
+The table `gaiadr2.aux_allwise_agn_gdr2_cross_id` contains 555934 Gaia DR2 objects which are part of the AllWISE AGN catalogue. The data can be extracted using the query
 
     SELECT * FROM gaiadr2.gaia_source AS dr2 WHERE dr2.source_id IN (SELECT source_id FROM gaiadr2.aux_allwise_agn_gdr2_cross_id)
 
-### ICRF3 dataset
-The table gaiadr2.aux_iers_gdr2_cross_id contains 2820 objects which are part of the ICRF3 database. All of these have `frame_rotator_object_type = 2` (but are not all objects with this property in DR2). The data for these objects can be extracted using the query
+### Matches from ICRF3 dataset
+The table gaiadr2.aux_iers_gdr2_cross_id contains 2820 Gaia DR2 objects which are part of the ICRF3 database. All of these have `frame_rotator_object_type = 2` (but are not all objects with this property in DR2). The data for these objects can be extracted using the query
 
     SELECT * FROM gaiadr2.gaia_source AS dr2 WHERE dr2.source_id IN (SELECT source_id FROM gaiadr2.aux_iers_gdr2_cross_id)
 
