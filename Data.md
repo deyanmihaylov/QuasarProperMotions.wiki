@@ -57,11 +57,28 @@ As discussed [above](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/D
 
 ## Gaia EDR3
 
+### Gaia EDR3 AGN
+
 In Gaia EDR3 there is a table `gaiaedr3.agn_cross_id` which contains 1614173 objects from the AllWISE AGN catalogue. This data can be obtained using the query
 
     SELECT * FROM gaiaedr3.gaia_source AS edr3
     WHERE edr3.source_id IN
     (SELECT source_id FROM gaiaedr3.agn_cross_id)
+
+### QSOs from Gaia DR1 in EDR3
+
+As discussed [above](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/Data/_edit#gaia-dr1), there are 2191 QSOs in Gaia DR1. Out of them, 2080 can be found in the table `gaiadr1.gaia_source` and 2079 can be matched to objects in Gaia DR2. Because of possible duplicate sources when matching between data releases, 2096 of these objects can be found in Gaia EDR3. The data can be obtained using the query
+
+    SELECT * FROM gaiaedr3.gaia_source AS edr3
+    WHERE edr3.source_id IN
+    (
+        SELECT dr3_source_id FROM gaiaedr3.dr2_neighbourhood AS dr2_nbhd
+        WHERE dr2_nbhd.dr2_source_id IN
+        (
+            SELECT dr2_source_id FROM gaiadr2.dr1_neighbourhood AS dr1_nbhd
+            WHERE dr1_nbhd.dr1_source_id IN (SELECT source_id FROM gaiadr1.aux_qso_icrf2_match)
+        )
+    )
 
 ## Additional data
 
