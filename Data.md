@@ -102,6 +102,17 @@ The 555934 Gaia DR2 objects which are part of the AllWISE AGN catalogue can be m
         WHERE dr2_nbhd.dr2_source_id IN (SELECT source_id FROM gaiadr2.aux_allwise_agn_gdr2_cross_id)
     )
 
+### Matches from ICRF3 dataset in Gaia DR2 in EDR3
+
+The 2820 Gaia DR2 objects which are part of the ICRF3 dataset can be matched to 2870 objects in Gaia EDR3. The data can be extracted using the query
+
+    SELECT * FROM gaiaedr3.gaia_source AS edr3
+    WHERE edr3.source_id IN
+    (
+        SELECT dr3_source_id FROM gaiaedr3.dr2_neighbourhood AS dr2_nbhd
+        WHERE dr2_nbhd.dr2_source_id IN (SELECT source_id FROM gaiadr2.aux_iers_gdr2_cross_id)
+    )
+
 ### Frame rotator type 2 sources from Gaia DR2 in EDR3
 
 The dataset of 2843 `frame_rotator_object_type = 2` objects in Gaia DR2 is matched to 2895 objects in Gaia EDR3. They data can be extracted using the query
