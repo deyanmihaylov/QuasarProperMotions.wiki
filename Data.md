@@ -34,6 +34,12 @@ The table gaiadr2.aux_iers_gdr2_cross_id contains 2820 objects which are part of
 
 FROT23 is shorthand for "Frame Rotation Object Type 2 or 3". In general, these are objects which were used in some way to fix the Gaia reference frame. The dataset is comprised of the objects for which the column `frame_rotator_object_type` has value 2 or 3. In principle this dataset can be split into 2, however in practice the objects with `frame_rotator_object_type = 2` are 2 orders of magnitude fewer than those with `frame_rotator_object_type = 3` and therefore we consider only the full dataset.
 
+### QSOs from Gaia DR1 in DR2
+
+As discussed [above](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/Data/_edit#gaia-dr1), there are 2191 QSOs in Gaia DR1. Out of them, 2080 can be found in the table `gaiadr1.gaia_source`. Furthermore, 2079 of these 2080 can be found in Gaia DR2. The data can be obtained using the query
+
+    SELECT * FROM gaiadr2.gaia_source AS dr2 WHERE dr2.source_id IN (SELECT dr2_source_id FROM gaiadr2.dr1_neighbourhood dr1_nbhd WHERE dr1_nbhd.dr1_source_id IN (SELECT source_id FROM gaiadr1.aux_qso_icrf2_match))
+
 ## Gaia EDR3
 
 ## Additional data
