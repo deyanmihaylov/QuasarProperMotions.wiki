@@ -23,7 +23,7 @@ These discrepancies are not too disconcerting, since there is only 1 quasar (out
 The situation becomes more involved in Data Release 2, because there are more objects which were observed and therefore more data to deal with. All in all, there are around half a million QSOs in Gaia DR2 for which astrometric measurements are available.
 
 ### Matches from AllWISE AGN dataset
-The table `gaiadr2.aux_allwise_agn_gdr2_cross_id` contains 555934 Gaia DR2 objects which are part of the AllWISE AGN catalogue. The data can be extracted using the query
+The table `gaiadr2.aux_allwise_agn_gdr2_cross_id` contains 555934 Gaia DR2 objects which are part of the AllWISE AGN catalogue (see [arXiv:1804.09377](https://arxiv.org/abs/1804.09377)). The data can be extracted using the query
 
     SELECT * FROM gaiadr2.gaia_source AS dr2 WHERE dr2.source_id IN (SELECT source_id FROM gaiadr2.aux_allwise_agn_gdr2_cross_id)
 
@@ -40,9 +40,16 @@ FROT23 is shorthand for "Frame Rotation Object Type 2 or 3". In general, these a
 
 As discussed [above](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/Data/_edit#gaia-dr1), there are 2191 QSOs in Gaia DR1. Out of them, 2080 can be found in the table `gaiadr1.gaia_source`. Furthermore, 2079 of these 2080 can be found in Gaia DR2. The data can be obtained using the query
 
-    SELECT * FROM gaiadr2.gaia_source AS dr2 WHERE dr2.source_id IN (SELECT dr2_source_id FROM gaiadr2.dr1_neighbourhood dr1_nbhd WHERE dr1_nbhd.dr1_source_id IN (SELECT source_id FROM gaiadr1.aux_qso_icrf2_match))
+    SELECT * FROM gaiadr2.gaia_source AS dr2
+    WHERE dr2.source_id IN
+    (SELECT dr2_source_id FROM gaiadr2.dr1_neighbourhood dr1_nbhd
+     WHERE dr1_nbhd.dr1_source_id IN (SELECT source_id FROM gaiadr1.aux_qso_icrf2_match))
 
 ## Gaia EDR3
+
+In Gaia EDR3 there is a table `gaiaedr3.agn_cross_id` which contains 1614173 objects from the AllWISE AGN catalogue. This data can be obtained using the query
+
+
 
 ## Additional data
 
