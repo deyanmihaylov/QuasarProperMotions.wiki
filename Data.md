@@ -12,6 +12,14 @@ There is a discrepancy between the entries in this table and the data available 
 
 we only find 2080 quasars, i.e., there are 111 entries which are not found in the official data release. According to private communication with François Mignard, this is because the CRF sample is prepared ahead of the official release, and some of the entires that were used for the CRF were removed from the release.
 
-These discrepancies are not too disconcerting, since there is only 1 quasar (out of the 2080) for which proper motions data is available, so any analysis is not possible and this is included here only for completeness. Below is the distribution of the 2191 quasars from gaiadr1.aux_qso_icrf2_match on the sky.
+These discrepancies are not too disconcerting, since there is only 1 quasar (out of the 2080) for which proper motions data is available, so any analysis is not possible and this is included here only for completeness. Below is the distribution of the 2191 quasars from `gaiadr1.aux_qso_icrf2_match` on the sky.
 
 ![](/Users/deyanmihaylov/Downloads/gaiadr1_qsos.png)
+
+## Gaia DR2
+
+## Gaia EDR3
+
+## Additional data
+
+## Production datasets
