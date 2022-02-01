@@ -75,6 +75,14 @@ In Gaia EDR3 there is a table `gaiaedr3.agn_cross_id` which contains 1614173 obj
     WHERE edr3.source_id IN
     (SELECT source_id FROM gaiaedr3.agn_cross_id)
 
+### Gaia EDR3 Frame Rotator Sources
+
+Sources used to compute the Gaia reference frame. The AGIS frame rotator algorithm has two different parts: the reference frame orientation; and the reference frame spin. The reference frame orientation is fixed using the International Earth Rotation and Reference System Service (=IERS) position of a subset of IERS sources defining the third realization of the International Coordinate Reference Frame (Charlot et al., 2020, submitted to A&A), http://hpiers.obspm.fr/icrs-pc/newwww/icrf/index.php. The reference frame spin is defined using the Gaia proper motion of a list of QSOs. The reference frame algorithms have an outliers scheme. Hence for each aspect we provide the considered sources and the used sources actually used, and the number of used sources might be lower than the number of considered sources. The data can be obtained using the following query
+
+    SELECT * FROM gaiaedr3.gaia_source AS edr3
+    WHERE edr3.source_id IN
+    (SELECT source_id FROM gaiaedr3.frame_rotator_source)
+
 ### QSOs from Gaia DR1 in EDR3
 
 As discussed [above](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/Data/_edit#gaia-dr1), there are 2191 QSOs in Gaia DR1. Out of them, 2080 can be found in the table `gaiadr1.gaia_source` and 2079 can be matched to objects in Gaia DR2. Because of possible duplicate sources when matching between data releases, 2096 matches for these objects can be found in Gaia EDR3. The data can be obtained using the query
