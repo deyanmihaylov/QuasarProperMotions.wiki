@@ -79,7 +79,7 @@ In Gaia EDR3 there is a table `gaiaedr3.agn_cross_id` which contains 1614173 obj
 
 ### Gaia EDR3 Frame Rotator Sources
 
-429249 sources used to compute the Gaia reference frame, found in table `gaiaedr3.frame_rotator_source`. 429203 of these sources (99.9%) are also contained in the Gaia EDR3 AGN table (see [here](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/Data/_edit#gaia-edr3-agn) for details).
+429249 sources used to compute the Gaia reference frame, found in table `gaiaedr3.frame_rotator_source`. 429203 of these sources (99.9%) are also contained in the Gaia EDR3 AGN table (see [here](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/Data#gaia-edr3-agn) for details).
 
 The AGIS frame rotator algorithm has two different parts:
 
@@ -168,4 +168,4 @@ FROT23 is shorthand for "Frame Rotation Object Type 2 or 3". In general, these a
 
 ### Gaia EDR3 AGN
 
-See [here](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/Data/_edit#gaia-edr3-agn) for details.
+See [here](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/Data#gaia-edr3-agn) for details.
