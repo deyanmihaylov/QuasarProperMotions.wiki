@@ -44,13 +44,13 @@ The Gaia CRF2 dataset (CRF stands for Celestial Reference Frame) is the union of
 
 ### Optical counterparts of ICRF sources
 
-This dataset has `frame_rotator_object_type = 2` and the data can be extracted using the query
+This dataset has `frame_rotator_object_type = 2` and contains 2843 objects. The data can be extracted using the query
 
     SELECT * FROM gaiadr2.gaia_source AS dr2 WHERE dr2.frame_rotator_object_type = 2
 
 ### Quasars matched to existing quasar catalogues
 
-This dataset has `frame_rotator_object_type = 3` and the data can be extracted using the query
+This dataset has `frame_rotator_object_type = 3` and contains 489163 sources. The data can be extracted using the query
 
     SELECT * FROM gaiadr2.gaia_source AS dr2 WHERE dr2.frame_rotator_object_type = 3
 
