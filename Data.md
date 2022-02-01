@@ -85,3 +85,7 @@ As discussed [above](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/D
 ## Additional data
 
 ## Production datasets
+
+### FROT23 dataset
+
+FROT23 is shorthand for "Frame Rotation Object Type 2 or 3". In general, these are objects which were used in some way to fix the Gaia reference frame. The dataset is comprised of the objects for which the column `frame_rotator_object_type` has value 2 or 3. In principle this dataset can be split into 2, however in practice the objects with `frame_rotator_object_type = 2` are 2 orders of magnitude fewer than those with `frame_rotator_object_type = 3` and therefore we consider only the full dataset.
