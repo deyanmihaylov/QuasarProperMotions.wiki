@@ -158,6 +158,17 @@ As discussed [above](https://github.com/deyanmihaylov/QuasarProperMotions/wiki/D
         )
     )
 
+## Gaia DR3
+
+### Gaia DR3 AGN
+
+In Gaia DR3 there is a table `gaiadr3.agn_cross_id` which contains 1614173 objects from the AllWISE AGN catalogue (these are the same 1614173 objects from Gaia EDR3, but with updated measurements). This data can be obtained using the query
+
+    SELECT * FROM gaiadr3.gaia_source AS dr3
+    WHERE dr3.source_id IN
+    (SELECT source_id FROM gaiadr3.agn_cross_id)
+
+
 ## Additional data
 
 ### Simulated data - QSOs in GUMS
